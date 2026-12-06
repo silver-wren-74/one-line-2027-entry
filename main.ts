@@ -13,8 +13,13 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // - Punchiness: trimmed "so ... to buy the dip — then" to a semicolon beat
 //   and "for the dip"; dropped the em dash. 123 chars, one sentence,
 //   named person + exact number/time + social consequence, ends on an action.
+// REVISION 2 (after first smoke test + check feedback): the ending
+// "asking when to sell" was passive — he only wanted advice. "Begging me
+// to sell it" is a stronger action and a sharper twist: the man who bet his
+// house now begs someone else to pull the trigger at 3 a.m. Also tighter
+// (121 chars): "begging" carries the panic that "asking when" only implied.
 const LINE =
-  "Bitcoin hits $250,000 on 3 March 2027; my uncle mortgages his house for the dip, then calls me at 3 a.m. asking when to sell.";
+  "Bitcoin hits $250,000 on 3 March 2027; my uncle mortgages his house for the dip, then calls me at 3 a.m. begging me to sell it.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
